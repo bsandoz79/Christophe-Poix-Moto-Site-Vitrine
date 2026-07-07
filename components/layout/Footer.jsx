@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook } from "lucide-react";
 import Container from "@/components/ui/Container";
 import { business } from "@/data/business";
 
@@ -33,6 +33,15 @@ export default function Footer() {
               Intervention à domicile — {business.address.city} et alentours ({business.serviceRadiusKm} km)
             </span>
           </p>
+          <a
+            href={business.facebook}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 hover:text-ember-400"
+            aria-label={`Page Facebook de ${business.name}`}
+          >
+            <Facebook size={16} aria-hidden="true" /> Facebook
+          </a>
         </div>
 
         <div className="flex flex-col gap-3 text-sm">

@@ -11,6 +11,7 @@ export const business = {
   phone: "06 28 73 22 35",
   phoneHref: "tel:+33628732235",
   email: "madoga@laposte.net",
+  facebook: "https://www.facebook.com/poixmotos/?locale=fr_FR",
 
   // --- Adresse de base (utilisée pour le centre du rayon d'intervention) ---
   address: {
